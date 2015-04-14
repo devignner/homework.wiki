@@ -10,7 +10,7 @@
 2. 자바의 java.util.Stack 을 활용 (원한다면 구현해도 상관없음 :smile: :+1:)
 
 ###[입력]
-*입력 파일 이름* : hw1.inp
+*입력 파일 이름* : hw1.inp  
 *입력 데이터* : [hw1.inp](https://github.com/devignner/homework/raw/nnoco/nnoco/hw1.inp)
 - 입력 파일의 각 줄(line)이 한 번의 입력이 된다.
 - 기본적으로 괄호는 (,),{,},[,],<,> 문자이다.
@@ -23,7 +23,7 @@
 ```
 
 ###[출력]
-*출력 파일 이름* : hw1.out
+*출력 파일 이름* : hw1.out  
 *출력 결과 파일(정답 비교용)* : [hw1.out](https://github.com/devignner/homework/raw/nnoco/nnoco/hw1.out)
 - 각 입력 줄과 동일한 줄에 해당 입력의 처리 결과를 출력한다.
 - 입력이 바른 경우에는 "올바름"이라는 문구를 출력한다.
